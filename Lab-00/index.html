@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Task: Use meaningful startup theme -->
+    <title>TechHaven Electronics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 id="shop-title">TechHaven</h1>
+        <div class="header-actions">
+            <!-- Task 5: Toggle button to switch between two styles -->
+            <button id="theme-btn">Toggle Theme</button>
+            <!-- Task 7: Print Page button using window.print() -->
+            <button type="button" onclick="window.print()">Print Page</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="welcome-section" class="card">
+            <h2>Welcome!</h2>
+            <p id="greeting-msg">Please click below to start.</p>
+            <button id="greet-btn">Get Personalized Greeting</button>
+        </section>
+
+        <section id="info-section" class="card">
+            <h2>About Our Service</h2>
+            <p id="about-text">We supply the latest electronics directly to your doorstep.</p>
+            <!-- Task 4 & 6: Button changing text on click -->
+            <button id="change-text-btn" onclick="updateAboutText()">Change Description</button>
+        </section>
+
+        <section id="price-calculator" class="card">
+            <h2>Fast Checkout</h2>
+            <p>Product: Wireless Earbuds (<span id="item-price"></span>)</p>
+            <p>Quantity selected: <span id="quantity-display">0</span></p>
+            <p>Total Estimated Price: $<span id="total-price">0.00</span></p>
+            <button id="calc-btn">Calculate Order (3 Earbuds)</button>
+        </section>
+
+        <section id="dynamic-content-section" class="card">
+            <h2>Track Your Orders</h2>
+            <!-- Task 4: Add and remove content dynamically -->
+            <div id="dynamic-container"></div>
+            <div class="action-row">
+                <button id="add-btn">Add Event</button>
+                <button id="remove-btn">Remove Event</button>
+            </div>
+        </section>
+
+        <section id="styling-section" class="card">
+            <h2>Interactive Event Styling</h2>
+            <!-- Task 6: Hover events changing style -->
+            <div id="style-box">Hover over me!</div>
+            <!-- Task 5: Use inline styles through JavaScript -->
+            <button id="style-btn" onclick="changeBoxStyle()">Change Color & Font Size</button>
+        </section>
+
+        <section id="contact-section" class="card">
+            <h2>Contact Us</h2>
+            <!-- Task 6 & 7: Form submission & validation -->
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="user-name">Name:</label>
+                    <input type="text" id="user-name" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="user-email">Email:</label>
+                    <input type="email" id="user-email" placeholder="Enter your email">
+                </div>
+                <button type="submit">Submit Request</button>
+            </form>
+            <p id="form-feedback"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">Foodie's Hub</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<section class="hero-about">
+    <h1>About Foodie's Hub</h1>
+    <p>Delicious meals made with fresh ingredients, connecting food lovers everywhere.</p>
+</section>
+<section class="stats">
+    <div class="stat">
+        <h3>1000+</h3>
+        <p>Happy Customers</p>
+    </div>
+    <div class="stat">
+        <h3>18</h3>
+        <p>Menu Items</p>
+    </div>
+    <div class="stat">
+        <h3>5★</h3>
+        <p>Average Rating</p>
+    </div>
+</section>
+
+<section class="mission">
+    <h2>Our Story</h2>
+    <p>
+        Welcome to Foodie's Hub, where passion for exceptional cuisine meets a commitment to quality and community. Founded in 2020 by a team of culinary enthusiasts, Foodie's Hub began as a small family-owned eatery with a simple mission: to serve delicious, fresh meals that bring people together.
+    </p>
+    <p>
+        Our story started in a cozy kitchen, experimenting with recipes that blend traditional flavors with modern twists. Today, we're proud to be a premium restaurant known for our handcrafted dishes, made with the finest ingredients sourced locally whenever possible. From our signature pizzas with artisanal toppings to juicy burgers and comforting pasta, every item on our menu reflects our dedication to taste, innovation, and sustainability.
+    </p>
+    <p>
+        At Foodie's Hub, we believe great food is about more than just eating—it's about creating memorable experiences. Our values center on quality, customer satisfaction, and fostering a welcoming atmosphere for families, friends, and food lovers alike. Whether you're joining us for a quick bite or a special celebration, our friendly team is here to make your visit unforgettable.
+    </p>
+    <p>
+        Come dine with us and discover why Foodie's Hub is more than a restaurant—it's a hub for foodies who crave the best!
+    </p>
+</section>
+
+<section class="reservation">
+    <div class="reservation-container">
+        <h2>Book a Table</h2>
+        <p>Reserve a spot and enjoy fine dining with us!</p>
+        <form class="reservation-form">
+            <div class="form-grid">
+                <div class="input-group">
+                    <label for="res-name">Full Name</label>
+                    <input type="text" id="res-name" placeholder="John Doe" required>
+                </div>
+                <div class="input-group">
+                    <label for="res-email">Email Address</label>
+                    <input type="email" id="res-email" placeholder="john@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="res-guests">Number of Guests</label>
+                    <input type="number" id="res-guests" min="1" max="20" placeholder="e.g., 2" required>
+                </div>
+                <div class="input-group">
+                    <label for="res-branch">Select Branch</label>
+                    <select id="res-branch" required>
+                        <option value="" disabled selected>Choose a location</option>
+                        <option value="jubilee">Jubilee Hills</option>
+                        <option value="banjara">Banjara Hills</option>
+                        <option value="hitech">Hi-Tech City</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="radio-group-container">
+                <label class="group-label">Seating Preference:</label>
+                <div class="radio-options">
+                    <label><input type="radio" name="seating" value="indoor" checked> Indoor</label>
+                    <label><input type="radio" name="seating" value="outdoor"> Outdoor (Patio)</label>
+                    <label><input type="radio" name="seating" value="window"> Window Seat</label>
+                </div>
+            </div>
+
+            <div class="checkbox-container">
+                <label><input type="checkbox" id="res-special" name="special"> This is a special occasion (Birthday/Anniversary)</label>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Confirm Reservation</button>
+                <button type="button" class="btn-secondary" disabled>Check Availability</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Foodie's Hub | All Rights Reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
